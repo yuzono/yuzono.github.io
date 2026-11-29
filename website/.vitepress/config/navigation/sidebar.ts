@@ -5,6 +5,7 @@ import type { DefaultTheme } from 'vitepress';
 
 const sidebar: DefaultTheme.SidebarMulti = {
   '/add-repo': defaultSidebar(),
+  '/runtime': defaultSidebar(),
   '/extensions/': defaultSidebar(),
   '/extensions-aniyomi/': defaultSidebar(),
   '/docs/': defaultSidebar(),
@@ -14,12 +15,13 @@ function defaultSidebar(): DefaultTheme.SidebarItem[] {
   return [
     {
       items: [
-        { text: 'Manga Extensions', link: '/extensions/' }
+        { text: 'Manga Extensions', link: '/extensions/' },
       ],
     },
     {
       items: [
-        { text: 'Anime Extensions', link: '/extensions-aniyomi/' }
+        { text: 'Anime Extensions', link: '/extensions-aniyomi/' },
+        { text: 'Runtime', link: '/runtime' },
       ],
     },
     {

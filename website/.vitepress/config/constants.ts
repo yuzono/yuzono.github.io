@@ -10,6 +10,12 @@ export const JSDELIVR_EXTENSION_PB = `https://cdn.jsdelivr.net/gh/${GITHUB_EXTEN
 // branch is also served from raw.githubusercontent.com and cdn.jsdelivr.net.
 export const EXTENSION_DOWNLOAD_HOSTS: readonly string[] = ['github.com', 'raw.githubusercontent.com', 'cdn.jsdelivr.net'];
 
+export const GITHUB_RUNTIME_REPO = 'keiyoushi/runtime';
+export const GITHUB_RUNTIME_PB = `https://github.com/${GITHUB_RUNTIME_REPO}/raw/repo/index.pb`;
+export const JSDELIVR_RUNTIME_PB = `https://cdn.jsdelivr.net/gh/${GITHUB_RUNTIME_REPO}@repo/index.pb`;
+export const GITHUB_RUNTIME_RELEASES_LATEST = `https://github.com/${GITHUB_RUNTIME_REPO}/releases/latest`;
+export const GITHUB_RUNTIME_APK = `${GITHUB_RUNTIME_RELEASES_LATEST}/download/keiyoushi-runtime.apk`;
+
 export const MIHON_REPO = 'mihonapp/mihon';
 export const MIHON_RELEASES_API = `https://api.github.com/repos/${MIHON_REPO}/releases/latest`;
 // Fallback shown when the latest release can't be fetched (offline, API rate limit, etc.).
