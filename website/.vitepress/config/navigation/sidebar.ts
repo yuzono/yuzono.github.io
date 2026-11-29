@@ -16,12 +16,12 @@ function defaultSidebar(): DefaultTheme.SidebarItem[] {
     {
       items: [
         { text: 'Manga Extensions', link: '/extensions/' },
+        { text: 'Runtime', link: '/runtime' },
       ],
     },
     {
       items: [
         { text: 'Anime Extensions', link: '/extensions-aniyomi/' },
-        { text: 'Runtime', link: '/runtime' },
       ],
     },
     {
